@@ -1,5 +1,5 @@
 
-#라이브러리(ex. three.js,  phaser.min, p5.js)없이 Webgl에서 어떻게 Collsiion Detection을 구현할 것인가?
+# 라이브러리(ex. three.js,  phaser.min, p5.js)없이 Webgl에서 어떻게 Collsiion Detection을 구현할 것인가?
 
 스택 오버플로우에서 얻은 답변은 다음과 같다. 
 
